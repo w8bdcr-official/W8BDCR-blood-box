@@ -96,3 +96,15 @@ MIT — see [LICENSE](LICENSE). Copyright (c) 2022 W8BDCR.
 ## Support
 
 Star the repo ⭐ and message us on Telegram: [@W8BDCR](https://t.me/W8BDCR)
+
+## 📊 Stars
+
+[![Star History](https://api.star-history.com/svg?repos=w8bdcr-official/W8BDCR-blood-box&type=Date)](https://www.star-history.com/?repos=w8bdcr-official%2FW8BDCR-blood-box&type=date)
+
+Star history chart for this repo — it fills in as people star it.
+
+## 🌍 StarMapper
+
+[![StarMapper](https://starmapper.bruniaux.com/api/map-image/w8bdcr-official/W8BDCR-blood-box)](https://starmapper.bruniaux.com/w8bdcr-official/W8BDCR-blood-box)
+
+*W8BDCR's own StarMapper map — dots appear on the world map as people from around the world star this repo. The map is empty until the repo has stars.*
